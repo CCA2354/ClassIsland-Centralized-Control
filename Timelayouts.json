@@ -4622,330 +4622,11 @@
 
       },
       "IsActive": false
-    },
-    "56cfe480-2b0d-4ad2-8487-576ef033a40d": {
-      "IsOverlay": false,
-      "OverlaySourceId": null,
-      "Name": "特-少-培优",
-      "Layouts": [
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "07:00:00",
-          "EndTime": "08:00:00",
-          "TimeType": 1,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "07:21:00",
-          "EndTime": "07:21:00",
-          "TimeType": 3,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": {
-            "IsWorking": false,
-            "Guid": "ae33bafb-f98e-4868-98ba-9eea3fbc73a9",
-            "Name": "新行动组",
-            "Actions": [
-              {
-                "IsCompleted": true,
-                "Id": "classisland.notification.weather",
-                "Settings": {
-                  "NotificationKind": 1
-                },
-                "IsActive": false
-              },
-              {
-                "IsCompleted": true,
-                "Id": "classisland.notification.weather",
-                "Settings": {
-                  "NotificationKind": 2
-                },
-                "IsActive": false
-              },
-              {
-                "IsCompleted": true,
-                "Id": "classisland.notification.weather",
-                "Settings": {
-                  "NotificationKind": 0
-                },
-                "IsActive": false
-              }
-            ],
-            "IsEnabled": true,
-            "IsRevertEnabled": false,
-            "Status": 0,
-            "IsActive": false
-          },
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "08:00:00",
-          "EndTime": "11:30:00",
-          "TimeType": 0,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "11:30:00",
-          "EndTime": "11:40:00",
-          "TimeType": 1,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "11:40:00",
-          "EndTime": "12:20:00",
-          "TimeType": 0,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "12:20:00",
-          "EndTime": "13:40:00",
-          "TimeType": 1,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "午休/午餐时间",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "13:40:00",
-          "EndTime": "14:20:00",
-          "TimeType": 0,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "13:30:00",
-          "EndTime": "13:30:00",
-          "TimeType": 3,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": {
-            "IsWorking": false,
-            "Guid": "f9e82468-c202-4d80-840e-05a53bc625b8",
-            "Name": "新行动组",
-            "Actions": [
-              {
-                "IsCompleted": true,
-                "Id": "classisland.notification.weather",
-                "Settings": {
-                  "NotificationKind": 1
-                },
-                "IsActive": false
-              },
-              {
-                "IsCompleted": true,
-                "Id": "classisland.notification.weather",
-                "Settings": {
-                  "NotificationKind": 2
-                },
-                "IsActive": false
-              },
-              {
-                "IsCompleted": true,
-                "Id": "classisland.notification.weather",
-                "Settings": {
-                  "NotificationKind": 0
-                },
-                "IsActive": false
-              }
-            ],
-            "IsEnabled": true,
-            "IsRevertEnabled": false,
-            "Status": 0,
-            "IsActive": false
-          },
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "14:20:00",
-          "EndTime": "14:35:00",
-          "TimeType": 1,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "14:35:00",
-          "EndTime": "15:15:00",
-          "TimeType": 0,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "15:15:00",
-          "EndTime": "15:30:00",
-          "TimeType": 1,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        },
-        {
-          "StartSecond": "",
-          "EndSecond": "",
-          "StartTime": "15:30:00",
-          "EndTime": "16:30:00",
-          "TimeType": 0,
-          "IsHideDefault": false,
-          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
-          "BreakName": "",
-          "ActionSet": null,
-          "AttachedObjects": {
-            "7625de96-38aa-4b71-b478-3f156dd9458d": {
-              "AlertShowMode": 2,
-              "ForecastShowMode": 2,
-              "IsAttachSettingsEnabled": true,
-              "IsActive": false
-            }
-          },
-          "IsActive": false
-        }
-      ],
-      "AttachedObjects": {
-
-      },
-      "IsActive": false
     }
   },
   "ClassPlans": {
     "47024057-87bf-4d0c-b8da-8af2e79d9d5f": {
-      "TimeLayoutId": "29c4b240-b7d2-43ce-a65f-31f53e1cbf05",
+      "TimeLayoutId": "d49f2d3d-bb06-4954-b77e-73b8a66be7db",
       "TimeRule": {
         "WeekDay": 1,
         "WeekCountDiv": 0,
@@ -5026,7 +4707,7 @@
           "IsActive": false
         },
         {
-          "SubjectId": "dd6f709d-12ea-4133-a2c8-d52c9d3eb9bb",
+          "SubjectId": "e6d7bfc6-ff87-4097-a4c5-6ec513a28bd5",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5035,7 +4716,7 @@
           "IsActive": false
         },
         {
-          "SubjectId": "44289d70-e493-426a-9cd2-cd4374c4da85",
+          "SubjectId": "7fe8417a-afec-470f-ba7f-b9f5bb667b9b",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5056,7 +4737,7 @@
       "IsActive": false
     },
     "2e78ab64-89b4-4b7a-a34a-4c307e18ab25": {
-      "TimeLayoutId": "29c4b240-b7d2-43ce-a65f-31f53e1cbf05",
+      "TimeLayoutId": "d49f2d3d-bb06-4954-b77e-73b8a66be7db",
       "TimeRule": {
         "WeekDay": 2,
         "WeekCountDiv": 0,
@@ -5146,7 +4827,7 @@
           "IsActive": false
         },
         {
-          "SubjectId": "44a6e097-7ad3-49bf-abc8-b5223c29cecb",
+          "SubjectId": "fac5f149-1d7d-4905-9f8f-127b403acc21",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5167,7 +4848,7 @@
       "IsActive": false
     },
     "751a28fc-a61f-4059-97a6-64738ed4e11a": {
-      "TimeLayoutId": "29c4b240-b7d2-43ce-a65f-31f53e1cbf05",
+      "TimeLayoutId": "d49f2d3d-bb06-4954-b77e-73b8a66be7db",
       "TimeRule": {
         "WeekDay": 3,
         "WeekCountDiv": 0,
@@ -5257,7 +4938,7 @@
           "IsActive": false
         },
         {
-          "SubjectId": "f73bb262-81f0-478d-8e61-5245520d2cb0",
+          "SubjectId": "1441d95a-ff3a-4545-8696-f7263621b11a",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5389,7 +5070,7 @@
       "IsActive": false
     },
     "d48219ca-db9e-4097-8dfb-2165c0f715c4": {
-      "TimeLayoutId": "56cfe480-2b0d-4ad2-8487-576ef033a40d",
+      "TimeLayoutId": "29c4b240-b7d2-43ce-a65f-31f53e1cbf05",
       "TimeRule": {
         "WeekDay": 5,
         "WeekCountDiv": 0,
@@ -5398,16 +5079,7 @@
       },
       "Classes": [
         {
-          "SubjectId": "27511bc4-0087-4f99-bb58-97e377c4255b",
-          "IsChangedClass": false,
-          "IsEnabled": true,
-          "AttachedObjects": {
-
-          },
-          "IsActive": false
-        },
-        {
-          "SubjectId": "3d1f948f-0ce2-4dc5-991b-563e5f2fbf7c",
+          "SubjectId": "d98a6ae5-3308-40d8-8092-9d38e652a893",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5425,7 +5097,61 @@
           "IsActive": false
         },
         {
+          "SubjectId": "b7ea1355-e59b-402e-9f5e-02ae4b0abd87",
+          "IsChangedClass": false,
+          "IsEnabled": true,
+          "AttachedObjects": {
+
+          },
+          "IsActive": false
+        },
+        {
+          "SubjectId": "f45b8f0d-c82e-4c3a-8a0a-f369d53ed4d2",
+          "IsChangedClass": false,
+          "IsEnabled": true,
+          "AttachedObjects": {
+
+          },
+          "IsActive": false
+        },
+        {
+          "SubjectId": "cb4fef32-32d5-4adb-bebd-cfd87c1915e9",
+          "IsChangedClass": false,
+          "IsEnabled": true,
+          "AttachedObjects": {
+
+          },
+          "IsActive": false
+        },
+        {
+          "SubjectId": "3d1f948f-0ce2-4dc5-991b-563e5f2fbf7c",
+          "IsChangedClass": false,
+          "IsEnabled": true,
+          "AttachedObjects": {
+
+          },
+          "IsActive": false
+        },
+        {
+          "SubjectId": "139e5e08-836f-4a86-8672-056dad987c8d",
+          "IsChangedClass": false,
+          "IsEnabled": true,
+          "AttachedObjects": {
+
+          },
+          "IsActive": false
+        },
+        {
           "SubjectId": "384a2107-6364-4a66-83ee-187de751fb7c",
+          "IsChangedClass": false,
+          "IsEnabled": true,
+          "AttachedObjects": {
+
+          },
+          "IsActive": false
+        },
+        {
+          "SubjectId": "048eef44-8771-4b9a-8f6f-e5614866254b",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5464,7 +5190,7 @@
       },
       "Classes": [
         {
-          "SubjectId": "1441d95a-ff3a-4545-8696-f7263621b11a",
+          "SubjectId": "f45b8f0d-c82e-4c3a-8a0a-f369d53ed4d2",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5473,7 +5199,7 @@
           "IsActive": false
         },
         {
-          "SubjectId": "1441d95a-ff3a-4545-8696-f7263621b11a",
+          "SubjectId": "d98a6ae5-3308-40d8-8092-9d38e652a893",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -5482,7 +5208,7 @@
           "IsActive": false
         },
         {
-          "SubjectId": "1441d95a-ff3a-4545-8696-f7263621b11a",
+          "SubjectId": "12aeda80-ae83-4cbf-8973-b9bd56fecb4f",
           "IsChangedClass": false,
           "IsEnabled": true,
           "AttachedObjects": {
@@ -6300,30 +6026,6 @@
           "ClassOnPreparingMaskText": "[未知课程]",
           "OutdoorClassOnPreparingMaskText": "即将上课",
           "ClassOnMaskText": "上课",
-          "ClassOffMaskText": "课间休息",
-          "ClassOffOverlayText": "",
-          "IsAttachSettingsEnabled": true,
-          "IsActive": false
-        }
-      },
-      "IsActive": false
-    },
-    "27511bc4-0087-4f99-bb58-97e377c4255b": {
-      "Name": "学业水平合格性考试",
-      "Initial": "合格考",
-      "TeacherName": "",
-      "IsOutDoor": false,
-      "AttachedObjects": {
-        "08f0d9c3-c770-4093-a3d0-02f3d90c24bc": {
-          "IsClassOnNotificationEnabled": true,
-          "IsClassOnPreparingNotificationEnabled": true,
-          "IsClassOffNotificationEnabled": true,
-          "ClassPreparingDeltaTime": 900,
-          "ClassOnPreparingText": "请坐和放宽，准备好接收试卷和答题纸",
-          "OutdoorClassOnPreparingText": "下节课程为户外课程，请合理规划时间，做好上课准备。",
-          "ClassOnPreparingMaskText": "学业水平合格性考试",
-          "OutdoorClassOnPreparingMaskText": "即将上课",
-          "ClassOnMaskText": "学业水平合格性考试",
           "ClassOffMaskText": "课间休息",
           "ClassOffOverlayText": "",
           "IsAttachSettingsEnabled": true,
